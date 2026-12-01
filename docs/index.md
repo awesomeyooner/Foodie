@@ -6,9 +6,9 @@ It's hard to choose my favorite food, so **all** of these here are my *top three
 
 <table>
   <tr>
-    <td align="center"><img src="./foods/kimchi-jigae/kimchi-jigae.png" width="280" alt="kimchi-jigae"></a><br><a href="./foods/kimchi-jigae/kimchi-jigae.md">Kimchi Jigae</a></td>
-    <td align="center"><img src="./foods/jjajangmyeon/jjajangmyeon.png" width="280" alt="jjajangmyeon"></a><br><a href="./foods/jjajangmyeon/jjajangmyeon.md">Jjajangmyeon</a></td>
-    <td align="center"><img src="./foods/bibimbap/bibimbap.png" width="280" alt="bibimbap"></a><br><a href="./foods/bibimbap/bibimbap.md">Bibimbap</a></td>
+    <td align="center"><img src="./foods/kimchi-jigae/kimchi-jigae.png" width="280" alt="kimchi-jigae"><br><a href="./foods/kimchi-jigae/kimchi-jigae.md">Kimchi Jigae</a></td>
+    <td align="center"><img src="./foods/jjajangmyeon/jjajangmyeon.png" width="280" alt="jjajangmyeon"><br><a href="./foods/jjajangmyeon/jjajangmyeon.md">Jjajangmyeon</a></td>
+    <td align="center"><img src="./foods/bibimbap/bibimbap.png" width="280" alt="bibimbap"><br><a href="./foods/bibimbap/bibimbap.md">Bibimbap</a></td>
   </tr>
 </table>
 
